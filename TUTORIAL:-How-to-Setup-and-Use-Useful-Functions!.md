@@ -32,6 +32,7 @@ To get your hands on this module, you'll have to install a plugin. Head over to 
 After you have gotten the plugin installed, open a new place in ROBLOX Studio, and then check out the plugins bar!
 
 Look around for something like this:
+
 _Note: This might look a bit different if you don't have as many plugins installed as I do._
 
 ![Plugins](http://i.imgur.com/w3SasTK.png)
