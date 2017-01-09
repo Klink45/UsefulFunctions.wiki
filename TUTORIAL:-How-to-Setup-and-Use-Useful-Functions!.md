@@ -69,6 +69,7 @@ As time goes by, I tend to update the module with new functions, fixes, and more
 Once the plugin has been updated, simply go to your place and click the "Add Module" button to update your module.
 
 **Keep in mind the new module will overwrite the old one**
+
 If the update might break your scripts requiring the older module, a warning will pop up telling you to update your scripts. If this sign does not show up, all of your scripts should work fine, with no fixes needed.
 
 # Use This Wiki!
