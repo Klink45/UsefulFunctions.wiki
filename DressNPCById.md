@@ -1,4 +1,4 @@
-### DEPRECATED IN FAVOR OF [GetCharacterAppearanceAsync()](http://wiki.roblox.com/index.php?title=API:Class/Players/GetCharacterAppearanceAsync). DO NOT USE THIS FOR NEW WORK
+# **DEPRECATED IN FAVOR OF [GetCharacterAppearanceAsync()](http://wiki.roblox.com/index.php?title=API:Class/Players/GetCharacterAppearanceAsync). DO NOT USE THIS FOR NEW WORK**
 
 # uf.DressNPCById(model, id)
 Dresses `model` up to match the ROBLOX player with a UserID matching `id`.
