@@ -1,0 +1,20 @@
+The purpose of this article is to record all of the versions of Useful Functions, so if you find you're using a version that is outdated or want to see new features added it is easy.
+
+This page will be updated each time Useful Functions is.
+
+# 3.1.1
+New features: Added [Alphabet()](https://github.com/Klink45/UsefulFunctions/wiki/Alphabet), [IsPlayer()](https://github.com/Klink45/UsefulFunctions/wiki/IsPlayer), [GetCharParts()](https://github.com/Klink45/UsefulFunctions/wiki/GetCharParts), [GetChildrenByClass()](https://github.com/Klink45/UsefulFunctions/wiki/GetChildrenByClass), and [GetVersion()](https://github.com/Klink45/UsefulFunctions/wiki/GetVersion) functions.
+
+Fixes/Improvements: Anything involving clients (Such as UI) can now be called by clients.
+
+Deprecations/Removals: Deprecated [DressNPCById()](https://github.com/Klink45/UsefulFunctions/wiki/DressNPCById).
+
+# 3.0.0
+New features: Totally rewrote the module, plugin, and (most) of the functions. Added [RoundSquare()](https://github.com/Klink45/UsefulFunctions/wiki/RoundSquare) function.
+
+Fixes/Improvements: Module is now fully compatible with [FilteringEnabled](http://wiki.roblox.com/index.php?title=Client-Server_Model_and_FilteringEnabled), various functions have been improved for performance, all UI elements have been updated whether visibly or under-the-hood, the module script has been renamed from "ModuleScript" to "UsefulFunctions" to prevent possible collisions with other scripts, and the plugin has been totally rewritten.
+
+Deprecations/Removals: Deprecated Fire(), ServerGetLocalPlayer(), GenerateUsername(), and Copy() functions (These functions are not documented except in the legacy modules' documentation). Module is now stored in ReplicatedStorage so there is no need for two separate modules in the game anymore (Client and server modules).
+
+# 2.0.0
+New features: Added plugin support for module.
