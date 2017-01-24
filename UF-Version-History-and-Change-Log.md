@@ -2,6 +2,11 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
+# 3.2.1
+New features: Added [HotColors() and ColdColors()](https://github.com/Klink45/UsefulFunctions/wiki/HotColors-and-ColdColors) functions as well as the [LoadingSign()](https://github.com/Klink45/UsefulFunctions/wiki/LoadingSign) function.
+
+Fixes/Improvements: GUI systems now use standard Events rather than RemoteEvents, so now clients can really call them!
+
 # 3.1.1
 New features: Added [Alphabet()](https://github.com/Klink45/UsefulFunctions/wiki/Alphabet), [IsPlayer()](https://github.com/Klink45/UsefulFunctions/wiki/IsPlayer), [GetCharParts()](https://github.com/Klink45/UsefulFunctions/wiki/GetCharParts), [GetChildrenByClass()](https://github.com/Klink45/UsefulFunctions/wiki/GetChildrenByClass), and [GetVersion()](https://github.com/Klink45/UsefulFunctions/wiki/GetVersion) functions.
 
