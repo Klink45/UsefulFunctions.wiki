@@ -3,3 +3,4 @@ Returns a rotating `ImageLabel` that looks like a loading sign to `plr`'s `Playe
 
 ### Notes
 * This function can only be called by the client or it will error.
+* The `parent` argument should be an actual `ScreenGui` object, not something like `PlayerGui`.
