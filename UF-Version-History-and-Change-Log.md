@@ -2,6 +2,11 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
+# 3.2.2
+New features: Added [MessageBoxTextBox()](https://github.com/Klink45/UsefulFunctions/wiki/MessageBoxTextBox) function.
+
+Fixes/Improvements: The [LoadingSign()](https://github.com/Klink45/UsefulFunctions/wiki/LoadingSign) function now has an argument for the parent the sign should be given to. Upon install, module now overwrites the `EventsLocal` script instead of adding a new one to `StarterPlayerScripts`.
+
 # 3.2.1
 New features: Added [HotColors() and ColdColors()](https://github.com/Klink45/UsefulFunctions/wiki/HotColors-and-ColdColors) functions as well as the [LoadingSign()](https://github.com/Klink45/UsefulFunctions/wiki/LoadingSign) function.
 
