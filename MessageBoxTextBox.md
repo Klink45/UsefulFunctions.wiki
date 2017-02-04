@@ -1,0 +1,2 @@
+## uf.MessageBoxTextBox(player, text, color)
+Creates a MessageBox with a `TextBox` for `player`. Returns whatever text `player` enters **unfiltered.** `color` can be `nil` and is the color to make the MessageBox be.
