@@ -6,6 +6,7 @@ This page will be updated each time Useful Functions is.
 New features: Added [Preload()](https://github.com/Klink45/UsefulFunctions/wiki/Preload) and [ConvertSecsToMinutes()](https://github.com/Klink45/UsefulFunctions/wiki/ConvertSecsToMinutes) functions.
 
 Fixes/Improvements: This page now has "(1)" in front of it so it always is displayed on top of the wiki pages.
+**EDIT:** The Useful Functions plugin also now has a picture!
 
 # 3.2.2
 New features: Added [MessageBoxTextBox()](https://github.com/Klink45/UsefulFunctions/wiki/MessageBoxTextBox) function.
