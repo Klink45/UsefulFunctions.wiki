@@ -2,6 +2,11 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
+# 3.4.3
+New features: Added [ImageBoxYN()](https://github.com/Klink45/UsefulFunctions/wiki/ImageBoxYN), [NotifyYN()](https://github.com/Klink45/UsefulFunctions/wiki/NotifyYN), and [Weld()](https://github.com/Klink45/UsefulFunctions/wiki/Weld) functions.
+
+Fixes/Improvements: [Message()](https://github.com/Klink45/UsefulFunctions/wiki/Message) function GUI now fills up the whole screen and has [TextScaled](http://wiki.roblox.com/index.php?title=API:Class/TextLabel/TextScaled) set to true if on a mobile device, fixes for the [MessageBoxYN()](https://github.com/Klink45/UsefulFunctions/wiki/MessageBoxYN) function on the client.
+
 # 3.3.2
 New features: Added [Preload()](https://github.com/Klink45/UsefulFunctions/wiki/Preload) and [ConvertSecsToMinutes()](https://github.com/Klink45/UsefulFunctions/wiki/ConvertSecsToMinutes) functions.
 
