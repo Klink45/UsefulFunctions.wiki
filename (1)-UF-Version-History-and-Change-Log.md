@@ -2,7 +2,7 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
-# 3.41.4
+# 3.5.4
 New features: Added [InTable()](https://github.com/Klink45/UsefulFunctions/wiki/InTable) function.
 
 Fixes/Improvements: The [DressHum()](https://github.com/Klink45/UsefulFunctions/wiki/DressHum) function now supports R15.
