@@ -5,7 +5,7 @@ This page will be updated each time Useful Functions is.
 # 3.5.4
 New features: Added [InTable()](https://github.com/Klink45/UsefulFunctions/wiki/InTable) function.
 
-Fixes/Improvements: The [DressHum()](https://github.com/Klink45/UsefulFunctions/wiki/DressHum) function now supports R15.
+Fixes/Improvements: The [DressHum()](https://github.com/Klink45/UsefulFunctions/wiki/DressHum) function now supports R15. Deprecated the [GetFaces()](https://github.com/Klink45/UsefulFunctions/wiki/GetFaces) function.
 
 # 3.4.3
 New features: Added [ImageBoxYN()](https://github.com/Klink45/UsefulFunctions/wiki/ImageBoxYN), [NotifyYN()](https://github.com/Klink45/UsefulFunctions/wiki/NotifyYN), and [Weld()](https://github.com/Klink45/UsefulFunctions/wiki/Weld) functions.
