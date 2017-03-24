@@ -19,7 +19,7 @@ Fixes/Improvements: This page now has "(1)" in front of it so it always is displ
 
 **EDIT:** The Useful Functions plugin also now has a picture!
 
-**EDIT #2** The Notifications GUI has been revamped. Expect more GUI changes soon.
+**EDIT #2:** The Notifications GUI has been revamped. Expect more GUI changes soon.
 
 # 3.2.2
 New features: Added [MessageBoxTextBox()](https://github.com/Klink45/UsefulFunctions/wiki/MessageBoxTextBox) function.
