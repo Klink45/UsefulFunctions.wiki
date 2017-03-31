@@ -2,6 +2,9 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
+# 3.6.4
+New features: Added [MoveTool()](https://github.com/Klink45/UsefulFunctions/wiki/MoveTool) and [SetToolCFrame()](https://github.com/Klink45/UsefulFunctions/wiki/SetToolCFrame) functions.
+
 # 3.5.4
 New features: Added [InTable()](https://github.com/Klink45/UsefulFunctions/wiki/InTable) function.
 
