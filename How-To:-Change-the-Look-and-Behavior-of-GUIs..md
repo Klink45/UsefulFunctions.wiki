@@ -1,6 +1,15 @@
 While Useful Functions includes a variety of useful GUI elements for your use throughout games, you might find that you want them to stand out or match the look of your game more. Luckily, Useful Functions 4 and up allow such changes to the GUIs to be made!
 
 ### Contents:
+[The System Folder](https://github.com/Klink45/UsefulFunctions/wiki/How-To%3A-Change-the-Look-and-Behavior-of-GUIs./_edit#the-system-folder)
+
+[Why Your GUI Changes Don't Save](https://github.com/Klink45/UsefulFunctions/wiki/How-To%3A-Change-the-Look-and-Behavior-of-GUIs./_edit#why-your-gui-changes-dont-save)
+
+[Disabling System Updates](https://github.com/Klink45/UsefulFunctions/wiki/How-To%3A-Change-the-Look-and-Behavior-of-GUIs./_edit#disabling-system-updates)
+
+[Making Sure Your GUIs Don't Break](https://github.com/Klink45/UsefulFunctions/wiki/How-To%3A-Change-the-Look-and-Behavior-of-GUIs./_edit#making-sure-your-guis-dont-break)
+
+[Caveats](https://github.com/Klink45/UsefulFunctions/wiki/How-To%3A-Change-the-Look-and-Behavior-of-GUIs./_edit#caveats)
 
 ## The System Folder
 All of the GUI elements Useful Functions uses are stored in a folder within its module script. Accessing them is really simple, just insert Useful Functions, view the explorer, and go to ReplicatedStorage > UsefulFunctions > Module > System. You may then change the elements how you please (See: [Making Sure Your GUIs Don't Break](https://github.com/Klink45/UsefulFunctions/wiki/_new#making-sure-your-guis-dont-break))
