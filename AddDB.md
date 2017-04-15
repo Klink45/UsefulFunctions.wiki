@@ -1,0 +1,2 @@
+## uf.AddDB(plr, time, dbname)
+Adds a `bool` value called "db" to `plr`. If `time` is specified, it will remove itself after `time` has passed, and if `dbname` is specified it will be named `dbname`. This is useful for adding player-specific debounces.
