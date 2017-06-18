@@ -1,5 +1,5 @@
 ## uf.ConvertSecsToMinutes(seconds)
-Converts an `integer`, `seconds`, into a string converting it into minutes.
+Converts an `integer`, `seconds`, into a `string` converting it into minutes.
 
 # Example
 
