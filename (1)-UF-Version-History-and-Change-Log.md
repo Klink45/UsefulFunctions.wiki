@@ -3,7 +3,9 @@ The purpose of this article is to record all of the versions of Useful Functions
 This page will be updated each time Useful Functions is.
 
 # 4.0.0
-New features: A lot. I'm sorry, I don't remember what was added here. Useful Functions has actually been in 4.0 for a while now so don't worry about anything.
+New features: Added [GetTopParent()](https://github.com/Klink45/UsefulFunctions/wiki/GetTopParent), [GetServiceParent()](https://github.com/Klink45/UsefulFunctions/wiki/GetServiceParent), [TweenCenter()](https://github.com/Klink45/UsefulFunctions/wiki/TweenCenter), [TweenOut()](https://github.com/Klink45/UsefulFunctions/wiki/TweenOut), [AddDB()](https://github.com/Klink45/UsefulFunctions/wiki/AddDB), [RemoveDB()](https://github.com/Klink45/UsefulFunctions/wiki/RemoveDB), [IsDB()](https://github.com/Klink45/UsefulFunctions/wiki/IsDB), [Increment()](https://github.com/Klink45/UsefulFunctions/wiki/Increment), and [IsBrickColor()](https://github.com/Klink45/UsefulFunctions/wiki/IsBrickColor) functions. Useful Functions is also now usable in plugins (documentation on that soon) and has a new redesigned UI. It'll also now alert you when you need to update your place's module.
+
+Deprecations/Removals: Deprecated the [Alphabet()](https://github.com/Klink45/UsefulFunctions/wiki/Alphabet), [CrashPlayer()](https://github.com/Klink45/UsefulFunctions/wiki/CrashPlayer) and [RoundSquare()](https://github.com/Klink45/UsefulFunctions/wiki/RoundSquare) functions. I will be deprecating more functions soon to prevent API bloat.
 
 # 3.6.4
 New features: Added [MoveTool()](https://github.com/Klink45/UsefulFunctions/wiki/MoveTool) and [SetToolCFrame()](https://github.com/Klink45/UsefulFunctions/wiki/SetToolCFrame) functions.
