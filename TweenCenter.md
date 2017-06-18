@@ -1,6 +1,6 @@
 ## uf.TweenCenter(Gui, style1, style2, time)
 
-Tweens 'Gui' to the center of the screen with the easing styles and time specified. The only argument needed is 'Gui', which should be a 'GuiObject'.
+Tweens `Gui` to the center of the screen with the easing styles and time specified. The only argument needed is `Gui`, which should be a `GuiObject`.
 
 # Usage
 
