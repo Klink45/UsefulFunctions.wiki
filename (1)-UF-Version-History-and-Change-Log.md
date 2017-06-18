@@ -2,6 +2,9 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
+# 4.0.0
+New features: A lot. I'm sorry, I don't remember what was added here. Useful Functions has actually been in 4.0 for a while now so don't worry about anything.
+
 # 3.6.4
 New features: Added [MoveTool()](https://github.com/Klink45/UsefulFunctions/wiki/MoveTool) and [SetToolCFrame()](https://github.com/Klink45/UsefulFunctions/wiki/SetToolCFrame) functions.
 
