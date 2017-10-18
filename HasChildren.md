@@ -1,3 +1,4 @@
+# DEPRECATED. DO NOT USE THIS FOR NEW WORK.
 # module.HasChildren(instance)
 Returns `true` if `instance` has any children, and `false` if it doesn't.
 
