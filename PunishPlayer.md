@@ -1,3 +1,6 @@
+# DEPRECATED. DO NOT USE THIS FOR NEW WORK.
+
+
 # uf.PunishPlayer(player)
 "Punishes" `player` by removing their character.
 
