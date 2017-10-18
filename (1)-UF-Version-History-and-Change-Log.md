@@ -5,7 +5,7 @@ This page will be updated each time Useful Functions is.
 # 5.0.0
 New features: Added [WalkTo()](https://github.com/Klink45/UsefulFunctions/wiki/WalkTo) function.
 
-Deprectations/Removals: Deprecated TweenTimeOfDay(), HasChildren(), GetAllChildren(), PunishPlayer(), UnpunishPlayer(), and CrashPlayer() functions.
+Deprectations/Removals: Deprecated TweenTimeOfDay(), HasChildren(), GetAllChildren(), PunishPlayer(), and UnpunishPlayer() functions.
 
 Fixes/Improvements: All module GUIs now scale with the screen size so your UI will look the same across all devices, DressChar() has been improved to pick up all faces in a humanoid, new tools for module devs to use ;)
 
