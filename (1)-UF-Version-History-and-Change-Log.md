@@ -9,6 +9,8 @@ Deprectations/Removals: Deprecated TweenTimeOfDay(), HasChildren(), GetAllChildr
 
 Fixes/Improvements: All module GUIs now scale with the screen size so your UI will look the same across all devices, DressChar() has been improved to pick up all faces in a humanoid, new tools for module devs to use ;)
 
+**NOTE: As of this version, a new script is inserted into ServerScriptService upon module installation called "ModuleRunner". This script allows some functions that would only work on the server be called on the client so that they are compatible outside experimental mode.**
+
 # 4.0.0
 New features: Added [GetTopParent()](https://github.com/Klink45/UsefulFunctions/wiki/GetTopParent), [GetServiceParent()](https://github.com/Klink45/UsefulFunctions/wiki/GetServiceParent), [TweenCenter()](https://github.com/Klink45/UsefulFunctions/wiki/TweenCenter), [TweenOut()](https://github.com/Klink45/UsefulFunctions/wiki/TweenOut), [AddDB()](https://github.com/Klink45/UsefulFunctions/wiki/AddDB), [RemoveDB()](https://github.com/Klink45/UsefulFunctions/wiki/RemoveDB), [IsDB()](https://github.com/Klink45/UsefulFunctions/wiki/IsDB), [Increment()](https://github.com/Klink45/UsefulFunctions/wiki/Increment), and [IsBrickColor()](https://github.com/Klink45/UsefulFunctions/wiki/IsBrickColor) functions. Useful Functions is also now usable in plugins (documentation on that soon) and has a new redesigned UI. It'll also now alert you when you need to update your place's module.
 
