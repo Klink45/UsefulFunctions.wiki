@@ -1,4 +1,4 @@
-# module.DressHum(instance, table)
+# uf.DressHum(instance, table)
 Dresses up any model (`instance`) containing a `Humanoid` with clothes from `table`.
 
 ### Warning: This will clear any clothes from `instance` when called.
