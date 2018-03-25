@@ -7,7 +7,7 @@ New features: No new features, but I'm keeping the date I updated the plugin her
 
 Deprecations/ Removals: Deprecated RandomActualUser() and DressNPCById() functions.
 
-Fixes/Improvements: If you call a GUI function without a Color3 argument, the module no longer assumes you want the Color3 to be the default. Instead, it does not mess with the color of your object at all. New scripts inserted no longer supply a link to the version change log since the actual module in the game could be a different version than it says.
+Fixes/Improvements: If you call a GUI function without a Color3 argument, the module no longer assumes you want the Color3 to be the default. Instead, it does not mess with the color of your object at all. New scripts inserted no longer supply a link to the version change log since the actual module in the game could be a different version than it says. Also fixed WalkTo() function.
 
 # 5.0.0 (10/18/2017)
 New features: Added [WalkTo()](https://github.com/Klink45/UsefulFunctions/wiki/WalkTo) function.
