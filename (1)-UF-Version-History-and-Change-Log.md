@@ -9,7 +9,7 @@ Deprecations/ Removals: Deprecated RandomActualUser() and DressNPCById() functio
 
 Fixes/Improvements: If you call a GUI function without a Color3 argument, the module no longer assumes you want the Color3 to be the default. Instead, it does not mess with the color of your object at all.
 
-# 5.0.0
+# 5.0.0 (10/18/2017)
 New features: Added [WalkTo()](https://github.com/Klink45/UsefulFunctions/wiki/WalkTo) function.
 
 Deprectations/Removals: Deprecated TweenTimeOfDay(), HasChildren(), GetAllChildren(), PunishPlayer(), and UnpunishPlayer() functions.
@@ -18,25 +18,25 @@ Fixes/Improvements: All module GUIs now scale with the screen size so your UI wi
 
 **NOTE: As of this version, a new script is inserted into ServerScriptService upon module installation called "ModuleRunner". This script allows some functions that would only work on the server be called on the client so that they are compatible outside experimental mode.**
 
-# 4.0.0
+# 4.0.0 (6/18/2017)
 New features: Added [GetTopParent()](https://github.com/Klink45/UsefulFunctions/wiki/GetTopParent), [GetServiceParent()](https://github.com/Klink45/UsefulFunctions/wiki/GetServiceParent), [TweenCenter()](https://github.com/Klink45/UsefulFunctions/wiki/TweenCenter), [TweenOut()](https://github.com/Klink45/UsefulFunctions/wiki/TweenOut), [AddDB()](https://github.com/Klink45/UsefulFunctions/wiki/AddDB), [RemoveDB()](https://github.com/Klink45/UsefulFunctions/wiki/RemoveDB), [IsDB()](https://github.com/Klink45/UsefulFunctions/wiki/IsDB), [Increment()](https://github.com/Klink45/UsefulFunctions/wiki/Increment), and [IsBrickColor()](https://github.com/Klink45/UsefulFunctions/wiki/IsBrickColor) functions. Useful Functions is also now usable in plugins (documentation on that soon) and has a new redesigned UI. It'll also now alert you when you need to update your place's module.
 
 Deprecations/Removals: Deprecated the [Alphabet()](https://github.com/Klink45/UsefulFunctions/wiki/Alphabet), [CrashPlayer()](https://github.com/Klink45/UsefulFunctions/wiki/CrashPlayer) and [RoundSquare()](https://github.com/Klink45/UsefulFunctions/wiki/RoundSquare) functions. I will be deprecating more functions soon to prevent API bloat.
 
-# 3.6.4
+# 3.6.4 (3/31/2017)
 New features: Added [MoveTool()](https://github.com/Klink45/UsefulFunctions/wiki/MoveTool) and [SetToolCFrame()](https://github.com/Klink45/UsefulFunctions/wiki/SetToolCFrame) functions.
 
-# 3.5.4
+# 3.5.4 (3/24/2017)
 New features: Added [InTable()](https://github.com/Klink45/UsefulFunctions/wiki/InTable) function.
 
 Fixes/Improvements: The [DressHum()](https://github.com/Klink45/UsefulFunctions/wiki/DressHum) function now supports R15. Deprecated the [GetFaces()](https://github.com/Klink45/UsefulFunctions/wiki/GetFaces) function.
 
-# 3.4.3
+# 3.4.3 (3/17/2017)
 New features: Added [ImageBoxYN()](https://github.com/Klink45/UsefulFunctions/wiki/ImageBoxYN), [NotifyYN()](https://github.com/Klink45/UsefulFunctions/wiki/NotifyYN), and [Weld()](https://github.com/Klink45/UsefulFunctions/wiki/Weld) functions.
 
 Fixes/Improvements: [Message()](https://github.com/Klink45/UsefulFunctions/wiki/Message) function GUI now fills up the whole screen and has [TextScaled](http://wiki.roblox.com/index.php?title=API:Class/TextLabel/TextScaled) set to true if on a mobile device, fixes for the [MessageBoxYN()](https://github.com/Klink45/UsefulFunctions/wiki/MessageBoxYN) function on the client.
 
-# 3.3.2
+# 3.3.2 (2/9/2017)
 New features: Added [Preload()](https://github.com/Klink45/UsefulFunctions/wiki/Preload) and [ConvertSecsToMinutes()](https://github.com/Klink45/UsefulFunctions/wiki/ConvertSecsToMinutes) functions.
 
 Fixes/Improvements: This page now has "(1)" in front of it so it always is displayed on top of the wiki pages.
@@ -45,29 +45,29 @@ Fixes/Improvements: This page now has "(1)" in front of it so it always is displ
 
 **EDIT #2:** The Notifications GUI has been revamped. Expect more GUI changes soon.
 
-# 3.2.2
+# 3.2.2 (2016)
 New features: Added [MessageBoxTextBox()](https://github.com/Klink45/UsefulFunctions/wiki/MessageBoxTextBox) function.
 
 Fixes/Improvements: The [LoadingSign()](https://github.com/Klink45/UsefulFunctions/wiki/LoadingSign) function now has an argument for the parent the sign should be given to. Upon install, module now overwrites the `EventsLocal` script instead of adding a new one to `StarterPlayerScripts`.
 
-# 3.2.1
+# 3.2.1 (2016)
 New features: Added [HotColors() and ColdColors()](https://github.com/Klink45/UsefulFunctions/wiki/HotColors-and-ColdColors) functions as well as the [LoadingSign()](https://github.com/Klink45/UsefulFunctions/wiki/LoadingSign) function.
 
 Fixes/Improvements: GUI systems now use standard Events rather than RemoteEvents, so now clients can really call them!
 
-# 3.1.1
+# 3.1.1 (2016)
 New features: Added [Alphabet()](https://github.com/Klink45/UsefulFunctions/wiki/Alphabet), [IsPlayer()](https://github.com/Klink45/UsefulFunctions/wiki/IsPlayer), [GetCharParts()](https://github.com/Klink45/UsefulFunctions/wiki/GetCharParts), [GetChildrenByClass()](https://github.com/Klink45/UsefulFunctions/wiki/GetChildrenByClass), and [GetVersion()](https://github.com/Klink45/UsefulFunctions/wiki/GetVersion) functions.
 
 Fixes/Improvements: Anything involving clients (Such as UI) can now be called by clients.
 
 Deprecations/Removals: Deprecated [DressNPCById()](https://github.com/Klink45/UsefulFunctions/wiki/DressNPCById).
 
-# 3.0.0
+# 3.0.0 (2016)
 New features: Totally rewrote the module, plugin, and (most) of the functions. Added [RoundSquare()](https://github.com/Klink45/UsefulFunctions/wiki/RoundSquare) function.
 
 Fixes/Improvements: Module is now fully compatible with [FilteringEnabled](http://wiki.roblox.com/index.php?title=Client-Server_Model_and_FilteringEnabled), various functions have been improved for performance, all UI elements have been updated whether visibly or under-the-hood, the module script has been renamed from "ModuleScript" to "UsefulFunctions" to prevent possible collisions with other scripts, and the plugin has been totally rewritten.
 
 Deprecations/Removals: Deprecated Fire(), ServerGetLocalPlayer(), GenerateUsername(), and Copy() functions (These functions are not documented except in the legacy modules' documentation). Module is now stored in ReplicatedStorage so there is no need for two separate modules in the game anymore (Client and server modules).
 
-# 2.0.0
+# 2.0.0 (2016)
 New features: Added plugin support for module.
