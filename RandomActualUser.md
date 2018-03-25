@@ -1,3 +1,4 @@
+# DEPRECATED. DO NOT USE THIS FOR NEW WORK.
 # uf.RandomActualUser(char)
 Returns a random username actually associated with a ROBLOX account. `char`, which is meant to be a model, can be nil, but if specified will be renamed to the returned name.
 
