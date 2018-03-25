@@ -2,7 +2,7 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
-#5.0.1 (3/25/2018)
+# 5.0.1 (3/25/2018)
 New features: No new features, but now I'm keeping the date I updated the plugin here.
 
 Deprecations/ Removals: Deprecated RandomActualUser() and DressNPCById() functions.
