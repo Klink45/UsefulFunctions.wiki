@@ -2,10 +2,15 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
+# 5.0.2 (5/8/2018)
+New features: Added [Region3FromPart()](https://github.com/Klink45/UsefulFunctions/wiki/Region3FromPart) function.
+
+Fixes/Improvements: The module require code is now automatically inserted into all new scripts that would otherwise say "Hello, world!". There's no need to use the plugin panel to add a script requiring the module into the game now, and it should improve overall development time for those using the module a bit.
+
 # 5.0.1 (3/25/2018)
 New features: No new features, but I'm keeping the date I updated the plugin here from now on. I also added the dates I updated the plugin from what was logged to previous notes.
 
-Deprecations/ Removals: Deprecated RandomActualUser() and DressNPCById() functions.
+Deprecations/Removals: Deprecated RandomActualUser() and DressNPCById() functions.
 
 Fixes/Improvements: If you call a GUI function without a Color3 argument, the module no longer assumes you want the Color3 to be the default. Instead, it does not mess with the color of your object at all. New scripts inserted no longer supply a link to the version change log since the actual module in the game could be a different version than it says. Also fixed WalkTo() function.
 
