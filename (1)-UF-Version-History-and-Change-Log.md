@@ -2,7 +2,7 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
-# 5.0.1 (8/16/2018)
+# 5.0.3 (8/16/2018)
 New features: Added [SetBodyColors()](https://github.com/Klink45/UsefulFunctions/wiki/SetBodyColors) function.
 
 # 5.0.2 (5/8/2018)
