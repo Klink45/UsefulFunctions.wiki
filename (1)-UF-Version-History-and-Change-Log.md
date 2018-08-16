@@ -5,6 +5,8 @@ This page will be updated each time Useful Functions is.
 # 5.0.3 (8/16/2018)
 New features: Added [SetBodyColors()](https://github.com/Klink45/UsefulFunctions/wiki/SetBodyColors) function.
 
+Fixes/Improvements: Changed the update alert text for the plugin.
+
 # 5.0.2 (5/8/2018)
 New features: Added [Region3FromPart()](https://github.com/Klink45/UsefulFunctions/wiki/Region3FromPart) function.
 
