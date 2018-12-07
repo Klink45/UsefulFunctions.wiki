@@ -2,6 +2,11 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
+# 5.1.5
+New features: Added [IsMessageBoxVisible()](https://github.com/Klink45/UsefulFunctions/wiki/IsMessageBoxVisible) function.
+
+Fixes/Improvements: [MessageBoxTextBox()](https://github.com/Klink45/UsefulFunctions/wiki/MessageBoxTextBox) will no longer reset its color if no color argument is given. Instead, it will keep the original color set by the developer.
+
 # 5.0.4 (9/14/2018)
 New features: Added [SetGUITransparency()](https://github.com/Klink45/UsefulFunctions/wiki/SetGUITransparency) function.
 
