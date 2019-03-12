@@ -2,6 +2,9 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
+# 5.1.6 (3/12/2019)
+Fixes/Improvements: Various fixes to functions and fixed memory leak with [AddDB()](https://github.com/Klink45/UsefulFunctions/wiki/AddDB).
+
 # 5.1.5 (12/7/2018)
 New features: Added [IsMessageBoxVisible()](https://github.com/Klink45/UsefulFunctions/wiki/IsMessageBoxVisible) function.
 
