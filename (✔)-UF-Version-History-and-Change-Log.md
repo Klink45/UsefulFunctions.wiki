@@ -2,6 +2,13 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
+# 5.2.7 (4/15/2019)
+New features: Added [Region3SurroundPoint()](https://github.com/Klink45/UsefulFunctions/wiki/Region3SurroundPoint), [ConvertSecsToMins()](https://github.com/Klink45/UsefulFunctions/wiki/ConvertSecsToMins), [IsHintVisible()](https://github.com/Klink45/UsefulFunctions/wiki/IsHintVisible), and [IsNotificationVisible()](https://github.com/Klink45/UsefulFunctions/wiki/IsNotificationVisible) functions.
+
+Fixes/Improvements: Many functions (especially table-related ones) have been optimized. Useful Functions UI elements now clean up themselves. Newly-added scripts are now selected. Deprecated functions' wiki page titles are now striked through to prevent confusion.
+
+Deprecations/Removals: Deprecated GetVersion(), TweenCenter(), TweenOut(), and ConvertSecsToMinutes(). **Starting now I will begin completely removing deprecated functions after a few months.** The module is getting too bloated.
+
 # 5.1.6 (3/12/2019)
 Fixes/Improvements: Various fixes to functions. Notably fixed memory leak with [AddDB()](https://github.com/Klink45/UsefulFunctions/wiki/AddDB) and fixed automatically requiring the module in new scripts. This page now has "✔" to distinguish it instead of the number "1".
 
