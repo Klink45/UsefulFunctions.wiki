@@ -1,3 +1,4 @@
+# DEPRECATED IN FAVOR OF [TweenService](https://developer.roblox.com/api-reference/class/TweenService). DO NOT USE THIS FOR NEW WORK.
 # uf.FadeSound(sound, increment, waittime, stop)
 Makes `sound` fade out. `increment` is a number representing how much the volume should lower each fade, `waittime` is how long to wait between the fade, and `stop` is whether or not `sound` should stop once the fade is done. All arguments can be `nil` except for `sound`.
 
