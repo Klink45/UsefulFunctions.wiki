@@ -1,3 +1,5 @@
+# DEPRECATED IN FAVOR OF [ConvertSecsToMins()](https://github.com/Klink45/UsefulFunctions/wiki/ConvertSecsToMins). DO NOT USE FOR NEW WORK.
+
 ## uf.ConvertSecsToMinutes(seconds)
 Converts an `integer`, `seconds`, into a `string` converting it into minutes.
 
