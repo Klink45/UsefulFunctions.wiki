@@ -1,3 +1,5 @@
+###DEPRECATED. DO NOT USE FOR NEW WORK.
+
 ## uf.HotColors() and uf.ColdColors()
 Returns a `table` of hot colors or cold colors depending on which function is called. The colors returned are `BrickColor`s.
 #  The Theory
