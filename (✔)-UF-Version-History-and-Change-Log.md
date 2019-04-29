@@ -2,6 +2,9 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
+#5.2.8 (4/29/2019)
+Fixes/Improvements: Fixed some functions I broke when optimizing (oof).
+
 # 5.2.7 (4/15/2019)
 New features: Added [Region3SurroundPoint()](https://github.com/Klink45/UsefulFunctions/wiki/Region3SurroundPoint), [ConvertSecsToMins()](https://github.com/Klink45/UsefulFunctions/wiki/ConvertSecsToMins), [IsHintVisible()](https://github.com/Klink45/UsefulFunctions/wiki/IsHintVisible), and [IsNotificationVisible()](https://github.com/Klink45/UsefulFunctions/wiki/IsNotificationVisible) functions.
 
