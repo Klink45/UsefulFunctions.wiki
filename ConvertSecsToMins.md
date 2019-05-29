@@ -10,9 +10,16 @@ print(uf.ConvertSecsToMins(60))
 `
 >1:00
 
+This would print"1:25":
+
+`
+print(uf.ConvertSecsToMins(85))
+`
+>1:25
+
 And this would print "60" into the output:
 
 `
 print(uf.ConvertSecsToMins(60, true))
 `
->1:25
+>60
