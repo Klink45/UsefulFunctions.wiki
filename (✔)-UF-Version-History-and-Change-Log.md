@@ -2,6 +2,13 @@ The purpose of this article is to record all of the versions of Useful Functions
 
 This page will be updated each time Useful Functions is.
 
+# 5.2.9 (1/7/2020)
+First update of the decade! Surprisingly, it's been almost a year since I've touched this module. I guess it's working out pretty good.
+
+New features: Added [GetRandomInPart()](https://github.com/Klink45/UsefulFunctions/wiki/GetRandomInPart) function.
+
+Fixes/Improvements: [Region3FromPart()](https://github.com/Klink45/UsefulFunctions/wiki/Region3FromPart) now supports rotated parts. All UI objects now have their BorderRadius set to 0 for easier editing and aesthetic reasons. The plugin no longer uses WaitForChild() to get the module in new scripts, enabling autocomplete in the script editor for functions. Also, the plugin no longer overrides default scripts to require the module if no module is in the place being edited.
+
 # 5.2.8 (4/29/2019)
 Fixes/Improvements: Fixed some functions I broke when optimizing (oof).
 
